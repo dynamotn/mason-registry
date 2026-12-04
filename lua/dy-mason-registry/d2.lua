@@ -11,7 +11,7 @@ return {
     'Linter',
   },
   source = {
-    id = 'pkg:github/terrastruct/d2@v0.9.0',
+    id = 'pkg:github/terrastruct/d2@v0.10.0',
     asset = {
       {
         target = 'darwin_x64',

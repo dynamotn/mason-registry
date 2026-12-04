@@ -13,7 +13,7 @@ return {
     'Linter',
   },
   source = {
-    id = 'pkg:github/opentofu/opentofu@v1.13.9',
+    id = 'pkg:github/opentofu/opentofu@v1.13.10',
     asset = {
       {
         target = 'darwin_arm64',
