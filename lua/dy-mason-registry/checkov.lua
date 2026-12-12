@@ -14,7 +14,7 @@ return {
     'Linter',
   },
   source = {
-    id = 'pkg:pypi/checkov@3.4.5',
+    id = 'pkg:pypi/checkov@3.4.14',
     supported_platforms = { 'unix' },
   },
   bin = {
