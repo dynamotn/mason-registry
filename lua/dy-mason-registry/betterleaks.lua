@@ -10,7 +10,7 @@ return {
     'Linter',
   },
   source = {
-    id = 'pkg:github/betterleaks/betterleaks@v1.10.1',
+    id = 'pkg:github/betterleaks/betterleaks@v2.0.3',
     asset = {
       {
         target = 'darwin_arm64',
