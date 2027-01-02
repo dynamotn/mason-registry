@@ -15,7 +15,7 @@ return {
   -- pinned; building it needs `cargo`, which dytoy installs (`dytoy --tool
   -- rust`)
   source = {
-    id = 'pkg:cargo/nufmt@13f2f8c3873ae73ba7e95e5e8fd4bdac6c019f5f?repository_url=https://github.com/nushell/nufmt&rev=true',
+    id = 'pkg:cargo/nufmt@f2755a40420f057294d996be22b3bb85d43f6098?repository_url=https://github.com/nushell/nufmt&rev=true',
   },
   bin = {
     nufmt = 'cargo:nufmt',

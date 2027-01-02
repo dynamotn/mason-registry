@@ -12,7 +12,7 @@ return {
     'Linter',
   },
   source = {
-    id = 'pkg:npm/prisma-lint@0.13.1',
+    id = 'pkg:npm/prisma-lint@0.14.1',
   },
   bin = {
     ['prisma-lint'] = 'npm:prisma-lint',
